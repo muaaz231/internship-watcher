@@ -1,0 +1,54 @@
+{
+  "_about": "Filters for watch.py. Edit freely; regexes are case-insensitive. The weekly tune-up updates this file.",
+
+  "alert_rules": {
+    "target_area_any_company": true,
+    "outside_area_big_company_only": true,
+    "remote": "big_only",
+    "max_individual_pushes_per_run": 4
+  },
+
+  "target_areas": {
+    "MN": "Minneapolis|Eden Prairie|St\\.? Paul|Saint Paul|Minnetonka|Edina|Hopkins|Chanhassen|Shakopee|Plymouth, MN|Maple Grove|Eagan|Bloomington, MN|Richfield|Golden Valley|St\\.? Louis Park|Roseville, MN|Arden Hills|Mendota Heights|Burnsville|Brooklyn Park|Wayzata|Chaska|Savage, MN|Fridley|Woodbury, MN|Twin Cities|Inver Grove|Lakeville|Apple Valley|Coon Rapids|Blaine, MN|Oakdale, MN|Maplewood, MN|Shoreview|New Brighton|Minnesota",
+    "NJ": "\\bNJ\\b|New Jersey|Jersey City|Newark|Hoboken|Princeton|Holmdel|Iselin|Parsippany|Morristown|Piscataway|Bridgewater|Trenton|Edison|Morris Plains|Roseland|Basking Ridge|Murray Hill|Rahway|Summit, NJ|Berkeley Heights|Warren, NJ|Whippany|Florham Park|Secaucus|Mahwah|Camden|Cherry Hill|Mount Laurel|Red Bank|Lawrenceville|Plainsboro|Somerset|New Brunswick",
+    "NYC": "NYC|New York, NY|New York City|Brooklyn|Manhattan|Long Island City|Queens|Bronx|Staten Island|White Plains|Stamford",
+    "PA": "\\bPA\\b|Pennsylvania|Philadelphia|Philly|King of Prussia|Conshohocken|Malvern|Wayne, PA|Bala Cynwyd|Pittsburgh|Harrisburg|Allentown|Bethlehem|Horsham|Blue Bell|Exton|Radnor|Fort Washington|Lancaster, PA|Reading, PA|State College",
+    "DC": "\\bDC\\b|D\\.C\\.|Washington, D|Washington DC",
+    "MD": "\\bMD\\b|Maryland|College Park|Baltimore|Bethesda|Rockville|Gaithersburg|Germantown|Laurel|Columbia, MD|Annapolis|Greenbelt|Hunt Valley|Silver Spring|Adelphi|Fort Meade|Annapolis Junction|Hanover, MD|Linthicum|Aberdeen|Frederick|Beltsville|Lanham|Bowie|Landover|Odenton|Towson|Owings Mills|Patuxent|Lexington Park",
+    "NoVA": "Arlington, VA|Arlington County|Lorton|Springfield, VA|Alexandria|Fort Belvoir|Woodbridge, VA|Manassas|Ashburn|Sterling, VA|Dulles|Leesburg|Herndon|Reston|Chantilly|Fairfax|Falls Church|McLean|Tysons|Vienna, VA|Annandale|Crystal City|Quantico|Northern Virginia"
+  },
+  "hot_areas": ["MN"],
+
+  "not_target_area": "Arlington, TX|Columbia, (MO|SC)|Washington,? (State|WA)|\\bWA\\b|Seattle|Bellevue|Redmond|Springfield, (IL|MO|MA|OH)|Plymouth, (MI|MA)|Bloomington, (IL|IN)|Columbia, MO|Laurel, MS|Frederick, CO|Paris|London",
+
+  "non_us": "\\b(Canada|Toronto|Vancouver|Montreal|Waterloo|Ottawa|London|UK|United Kingdom|India|Bangalore|Bengaluru|Hyderabad|Singapore|Germany|Berlin|Munich|France|Paris|Ireland|Dublin|Poland|Mexico|Israel|Tel Aviv|Japan|Tokyo|China|Shanghai|Beijing|Hong Kong|Australia|Sydney|Netherlands|Amsterdam|Spain|Switzerland|Zurich|Brazil|Korea|Taiwan|Philippines)\\b",
+
+  "want_title": "software|\\bswe\\b|\\bsde\\b|developer|engineer|engineering|backend|back-end|full.?stack|frontend|front-end|\\bweb\\b|mobile|\\bios\\b|android|\\bai\\b|a\\.i\\.|artificial intelligence|machine learning|\\bml\\b|\\bllm|data|analytics|cloud|devops|\\bsre\\b|infrastructure|platform|security|cyber|embedded|firmware|robot|autonom|computer|\\bit\\b|information technology|technology|\\btech\\b|automation|systems|quantitative dev",
+
+  "exclude_title": "\\b(PhD|Ph\\.D|Master'?s|MBA|Graduate Intern|Grad Intern|Postdoc|High School|Product Manag|Program Manag|Project Manag|Marketing|Sales|Account(ing|ant)|Finance|Financial Analyst|Audit|Tax|Legal|HR|Human Resources|Recruit|Supply Chain|Procurement|Logistics|Mechanical|Civil|Chemical|Structural|Bridge|Electrical Eng|Analog|RF|Manufacturing|Process Eng|Quality Eng|Underwrit|Actuar|Investment|Trader|Trading Intern|Quantitative Research|Pharmacy|Nurs|Clinical|Radiology|Facilities|HVAC|Business Analyst|Consult|Design(er)? Intern|UX Research|Communications|Journalism|Production Intern|Operations Intern|People Analytics|Trading Operations|Skillbridge|Co-?op|Market Research|Immunology|Lab Research|Sensory|Help ?Desk|Service Desk|Desktop Support|Tech(nical)? Support|IT Support|Field Service|Customer Support)\\b",
+
+  "senior_only_title": "rising senior|senior year|final year|grad(uating)? (in )?202[78]|202[78] grad|class of 202[78]|new grad",
+
+  "early_friendly_title": "freshm|sophomore|first.year|second.year|underclass|explore|discover|launch|\\bstep\\b|early (career|insight|talent)|pre-?intern|ignite",
+
+  "big_company": "^(Google|Alphabet|Meta|Apple|Amazon|AWS|Microsoft|Netflix|Nvidia|NVIDIA|IBM|Oracle|Cisco|Intel|AMD|Qualcomm|Adobe|Salesforce|JPMorgan|JP Morgan|Goldman|Morgan Stanley|Citi|Bank of America|Wells Fargo|Capital One|Lockheed|Northrop|RTX|Raytheon|Boeing|General Dynamics|GDIT|Leidos|Booz|Deloitte|PwC|KPMG|EY|Ernst|Accenture|Verizon|AT&T|Comcast|Johnson & Johnson|Merck|Pfizer|Prudential|MetLife|BlackRock|Mastercard|Visa|American Express|Fannie|Freddie|Marriott|GEICO|Travelers|UnitedHealth|Optum|CVS|Cigna|Elevance|BAE|L3Harris|SAIC|CACI|Peraton|Constellation|Exelon|Textron|Disney|NBCUniversal|Bristol|Novartis|Sanofi|AstraZeneca|S&P|Moody|Nasdaq|Fidelity|Vanguard|PNC|Truist|TD|Two Sigma|Jane Street|Citadel|Hudson River|Five Rings|D\\. ?E\\. ?Shaw|Tesla|SpaceX|Uber|Lyft|Airbnb|LinkedIn|Bloomberg|Stripe|Palantir|Waymo|TikTok|ByteDance|Databricks|OpenAI|Anthropic|Scale AI|Datadog|Cloudflare|Snowflake|MongoDB|ServiceNow|Workday|Intuit|PayPal|eBay|Expedia|Zillow|DoorDash|Robinhood|Coinbase|Pinterest|Snap|Figma|Notion|Ramp|Duolingo|Rippling|Roblox|Atlassian|Dell|HP|Hewlett Packard|Micron|Texas Instruments|Honeywell|GE|General Electric|Caterpillar|John Deere|Deere|Ford|General Motors|GM|State Farm|Allstate|Progressive|Liberty Mutual|USAA|Charles Schwab|T-Mobile|Walmart|Target|Home Depot|Lowe's|Costco|Best Buy|Medtronic|3M|General Mills|U\\.?S\\.? Bank|Ameriprise|Cargill|Thomson Reuters|C\\.H\\. Robinson|Ecolab|Kroger|Nike|Procter|P&G|PepsiCo|Coca-Cola|Mayo Clinic|Johns Hopkins|MITRE|Lawrence Livermore|Aerospace Corp|Sandia|Argonne|NASA|Federal Reserve|Broadcom|VMware|Splunk|Autodesk|Arm|Samsung|Sony|Siemens|Bosch|Philips)\\b",
+
+  "ats_boards": {
+    "_note": "Direct company boards: these post faster than the GitHub lists. Bad slugs are logged in state/health.json and pruned by the weekly tune-up.",
+    "greenhouse": ["datadog", "stripe", "robinhood", "figma", "databricks", "airbnb", "pinterest", "roblox", "coinbase", "cloudflare", "duolingo", "lyft", "doordashusa", "scaleai", "anthropic", "point72", "squarespace", "mongodb", "twilio", "affirm", "brex", "gitlab", "samsara", "asana"],
+    "lever": ["palantir", "spotify", "plaid"],
+    "ashby": ["ramp", "openai", "notion", "cohere", "perplexity-ai"],
+    "workday": [
+      {"name": "Target", "host": "target.wd5.myworkdayjobs.com", "tenant": "target", "site": "targetcareers"},
+      {"name": "UnitedHealth Group", "host": "uhg.wd1.myworkdayjobs.com", "tenant": "uhg", "site": "External"},
+      {"name": "Medtronic", "host": "medtronic.wd1.myworkdayjobs.com", "tenant": "medtronic", "site": "MedtronicCareers"},
+      {"name": "3M", "host": "3m.wd1.myworkdayjobs.com", "tenant": "3m", "site": "Search"},
+      {"name": "U.S. Bank", "host": "usbank.wd1.myworkdayjobs.com", "tenant": "usbank", "site": "US_Bank_Careers"},
+      {"name": "Ameriprise", "host": "ameriprise.wd5.myworkdayjobs.com", "tenant": "ameriprise", "site": "Ameriprise"},
+      {"name": "Capital One", "host": "capitalone.wd12.myworkdayjobs.com", "tenant": "capitalone", "site": "Capital_One"},
+      {"name": "Prudential", "host": "pru.wd5.myworkdayjobs.com", "tenant": "pru", "site": "Careers"},
+      {"name": "Johnson & Johnson", "host": "jj.wd5.myworkdayjobs.com", "tenant": "jj", "site": "JJ"},
+      {"name": "Merck", "host": "msd.wd5.myworkdayjobs.com", "tenant": "msd", "site": "SearchJobs"}
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+name: Internship watcher
+
+on:
+  # schedule:                # turned on once the repo is public and the Pushover secrets are added
+  #   - cron: "*/10 * * * *"   # GitHub may start runs a few minutes late
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: internship-watcher
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check for new postings
+        env:
+          PUSHOVER_TOKEN: ${{ secrets.PUSHOVER_TOKEN }}
+          PUSHOVER_USER: ${{ secrets.PUSHOVER_USER }}
+        run: python3 -I watch.py
+
+      - name: Save what was seen
+        run: |
+          git config user.name "internship-watcher"
+          git config user.email "internship-watcher@users.noreply.github.com"
+          git add state logs
+          if git diff --cached --quiet; then
+            echo "nothing new"
+          else
+            git commit -m "watcher: update seen postings" -q
+            git pull --rebase -q || true
+            git push -q
+          fi
