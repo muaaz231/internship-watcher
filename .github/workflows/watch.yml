@@ -2,7 +2,7 @@ name: Internship watcher
 
 on:
   schedule:
-    - cron: "*/10 * * * *"   # GitHub may start runs a few minutes late.
+    - cron: "3-59/10 * * * *"   # Every 10 min at :03, :13, ... to avoid the busy top of the hour. GitHub may start runs a few minutes late.
   workflow_dispatch:
     inputs:
       test_alert:
