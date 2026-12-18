@@ -1,0 +1,165 @@
+{
+ "ashby:cohere": {
+  "last_ok": "2026-12-18"
+ },
+ "ashby:notion": {
+  "last_ok": "2026-12-18"
+ },
+ "ashby:openai": {
+  "last_ok": "2026-12-18"
+ },
+ "ashby:perplexity-ai": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-18",
+  "last_error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "ashby:ramp": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:affirm": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:airbnb": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:anthropic": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:asana": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:brex": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:cloudflare": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:coinbase": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:databricks": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:datadog": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:doordashusa": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:duolingo": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:figma": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:gitlab": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:lyft": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:mongodb": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:pinterest": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:point72": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:robinhood": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:roblox": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:samsara": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:scaleai": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:squarespace": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:stripe": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:twilio": {
+  "last_ok": "2026-12-18"
+ },
+ "lever:palantir": {
+  "last_ok": "2026-12-18"
+ },
+ "lever:plaid": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-18",
+  "last_error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "lever:spotify": {
+  "last_ok": "2026-12-18"
+ },
+ "list:Simplify": {
+  "last_ok": "2026-12-18"
+ },
+ "list:sndsh404": {
+  "last_ok": "2026-12-18"
+ },
+ "list:speedyapply": {
+  "last_ok": "2026-12-18"
+ },
+ "list:vanshb03": {
+  "last_ok": "2026-12-18"
+ },
+ "list:zapply": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:3m": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-18",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ "workday:ameriprise": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-18",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ "workday:capitalone": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:jj": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-18",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ "workday:medtronic": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-18",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ "workday:msd": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-18",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ "workday:pru": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-18",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ "workday:target": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-18",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ "workday:uhg": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-18",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ "workday:usbank": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-18",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
+ }
+}
