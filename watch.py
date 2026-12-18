@@ -342,7 +342,7 @@ def main():
     # so turning on a new board doesn't send its whole backlog as alerts
     quiet = {n for n in names if "last_ok" not in health.get(n, {})}
     records = []
-    with ThreadPoolExecutor(8) as ex:
+    with ThreadPoolExecutor(12) as ex:
         for name, recs, err in ex.map(run, jobs):
             h = health.setdefault(name, {})
             if err:
