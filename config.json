@@ -81,9 +81,7 @@
         "host": "pru.wd5.myworkdayjobs.com",
         "tenant": "pru",
         "site": "Careers"
-      }
-    ],
-    "workday_disabled": [
+      },
       {
         "name": "Target",
         "host": "target.wd5.myworkdayjobs.com",
@@ -127,8 +125,5 @@
         "site": "SearchJobs"
       }
     ]
-  },
-  "_notes": {
-    "workday_disabled": "Returned HTTP 429/422 from GitHub Actions on 2026-12-18. Not checked; the GitHub lists still cover these companies. Revisit in a weekly tune-up."
   }
 }

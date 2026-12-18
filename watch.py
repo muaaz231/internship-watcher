@@ -176,7 +176,7 @@ def src_workday(w):
         with WD_LOCK:
             for attempt in range(2):
                 try:
-                    d = json.loads(fetch(url, data=body, headers={"Content-Type": "application/json"}))
+                    d = json.loads(fetch(url, data=body, headers={"Content-Type": "application/json", "Accept-Language": "en-US"}))
                     break
                 except urllib.error.HTTPError as e:
                     if e.code != 429 or attempt:
