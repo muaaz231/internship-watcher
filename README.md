@@ -6,8 +6,7 @@ script on GitHub Actions.
 
 ## What alerts
 - Real tech roles: SWE, AI/ML, data, cloud, security, embedded, IT (not help desk or tech support).
-- Any company in NJ, NYC, PA, DC, Maryland, Northern Virginia (Lorton, Arlington, Ashburn and nearby),
-  and the Minneapolis / Eden Prairie area. Minnesota alerts are high priority.
+- Any company in certain target areas of high priority.
 - Anywhere else in the US only for large companies. Remote roles only for large companies.
 - Senior-only, grad-degree, non-tech and non-summer roles are skipped.
 
