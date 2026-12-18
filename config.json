@@ -65,6 +65,26 @@
     ],
     "workday": [
       {
+        "name": "Medtronic",
+        "host": "medtronic.wd1.myworkdayjobs.com",
+        "tenant": "medtronic",
+        "site": "MedtronicCareers"
+      },
+      {
+        "name": "Capital One",
+        "host": "capitalone.wd12.myworkdayjobs.com",
+        "tenant": "capitalone",
+        "site": "Capital_One"
+      },
+      {
+        "name": "Prudential",
+        "host": "pru.wd5.myworkdayjobs.com",
+        "tenant": "pru",
+        "site": "Careers"
+      }
+    ],
+    "workday_disabled": [
+      {
         "name": "Target",
         "host": "target.wd5.myworkdayjobs.com",
         "tenant": "target",
@@ -75,12 +95,6 @@
         "host": "uhg.wd1.myworkdayjobs.com",
         "tenant": "uhg",
         "site": "External"
-      },
-      {
-        "name": "Medtronic",
-        "host": "medtronic.wd1.myworkdayjobs.com",
-        "tenant": "medtronic",
-        "site": "MedtronicCareers"
       },
       {
         "name": "3M",
@@ -101,18 +115,6 @@
         "site": "Ameriprise"
       },
       {
-        "name": "Capital One",
-        "host": "capitalone.wd12.myworkdayjobs.com",
-        "tenant": "capitalone",
-        "site": "Capital_One"
-      },
-      {
-        "name": "Prudential",
-        "host": "pru.wd5.myworkdayjobs.com",
-        "tenant": "pru",
-        "site": "Careers"
-      },
-      {
         "name": "Johnson & Johnson",
         "host": "jj.wd5.myworkdayjobs.com",
         "tenant": "jj",
@@ -125,5 +127,8 @@
         "site": "SearchJobs"
       }
     ]
+  },
+  "_notes": {
+    "workday_disabled": "Returned HTTP 429/422 from GitHub Actions on 2026-12-18. Not checked; the GitHub lists still cover these companies. Revisit in a weekly tune-up."
   }
 }

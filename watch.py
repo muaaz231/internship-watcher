@@ -334,6 +334,13 @@ def main():
             return name, [], f"{type(e).__name__}: {str(e)[:160]}"
 
     today = dt.date.today().isoformat()
+    names = {j[0] for j in jobs}
+    for n in list(health):          # drop health entries for sources removed from config
+        if n not in names:
+            del health[n]
+    # a source that has never worked before gets its current postings recorded quietly,
+    # so turning on a new board doesn't send its whole backlog as alerts
+    quiet = {n for n in names if "last_ok" not in health.get(n, {})}
     records = []
     with ThreadPoolExecutor(8) as ex:
         for name, recs, err in ex.map(run, jobs):
@@ -346,6 +353,11 @@ def main():
                 for k in ("failing_since", "last_error", "fail_runs"):
                     h.pop(k, None)
                 h["last_ok"] = today
+            if name in quiet and not err:
+                for r in recs:
+                    seen.setdefault(h8(r["uid"]), today)
+                    seen.setdefault("k" + h8(ckey(r["company"], r["title"])), today)
+                recs = []
             records += recs
             log(f"{name}: {len(recs)}" + (f"  ERROR {err}" if err else ""))
 
