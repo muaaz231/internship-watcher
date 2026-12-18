@@ -115,12 +115,12 @@
   "last_ok": "2026-12-18"
  },
  "workday:3m": {
-  "fail_runs": 1,
+  "fail_runs": 2,
   "failing_since": "2026-12-18",
   "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "workday:ameriprise": {
-  "fail_runs": 1,
+  "fail_runs": 2,
   "failing_since": "2026-12-18",
   "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
@@ -128,37 +128,33 @@
   "last_ok": "2026-12-18"
  },
  "workday:jj": {
-  "fail_runs": 1,
+  "fail_runs": 2,
   "failing_since": "2026-12-18",
   "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "workday:medtronic": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-18",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
+  "last_ok": "2026-12-18"
  },
  "workday:msd": {
-  "fail_runs": 1,
+  "fail_runs": 2,
   "failing_since": "2026-12-18",
   "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "workday:pru": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-18",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
+  "last_ok": "2026-12-18"
  },
  "workday:target": {
-  "fail_runs": 1,
+  "fail_runs": 2,
   "failing_since": "2026-12-18",
   "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "workday:uhg": {
-  "fail_runs": 1,
+  "fail_runs": 2,
   "failing_since": "2026-12-18",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
+  "last_error": "HTTPError: HTTP Error 422: Unprocessable Entity"
  },
  "workday:usbank": {
-  "fail_runs": 1,
+  "fail_runs": 2,
   "failing_since": "2026-12-18",
   "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
  }
