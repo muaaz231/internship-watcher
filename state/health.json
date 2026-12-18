@@ -1,4 +1,7 @@
 {
+ "ashby:aurora-operations-inc": {
+  "last_ok": "2026-12-18"
+ },
  "ashby:cohere": {
   "last_ok": "2026-12-18"
  },
@@ -32,6 +35,9 @@
  "greenhouse:coinbase": {
   "last_ok": "2026-12-18"
  },
+ "greenhouse:compeerfinancial": {
+  "last_ok": "2026-12-18"
+ },
  "greenhouse:databricks": {
   "last_ok": "2026-12-18"
  },
@@ -47,7 +53,16 @@
  "greenhouse:figma": {
   "last_ok": "2026-12-18"
  },
+ "greenhouse:fiveringsllc": {
+  "last_ok": "2026-12-18"
+ },
  "greenhouse:gitlab": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:icapitalnetwork": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:janestreet": {
   "last_ok": "2026-12-18"
  },
  "greenhouse:lyft": {
@@ -74,13 +89,25 @@
  "greenhouse:scaleai": {
   "last_ok": "2026-12-18"
  },
+ "greenhouse:schonfeld": {
+  "last_ok": "2026-12-18"
+ },
  "greenhouse:squarespace": {
   "last_ok": "2026-12-18"
  },
  "greenhouse:stripe": {
   "last_ok": "2026-12-18"
  },
+ "greenhouse:tactilemedical": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:thenewyorktimes": {
+  "last_ok": "2026-12-18"
+ },
  "greenhouse:twilio": {
+  "last_ok": "2026-12-18"
+ },
+ "greenhouse:virtu": {
   "last_ok": "2026-12-18"
  },
  "lever:palantir": {
@@ -107,13 +134,75 @@
  "workday:3m": {
   "last_ok": "2026-12-18"
  },
+ "workday:abbott": {
+  "last_ok": "2026-12-18"
+ },
  "workday:ameriprise": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:bah": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:bloomberg": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:boeing": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:bristolmyerssquibb": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:caci": {
   "last_ok": "2026-12-18"
  },
  "workday:capitalone": {
   "last_ok": "2026-12-18"
  },
+ "workday:chrobinson": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:cigna": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:citi": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:comcast": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-18",
+  "last_error": "HTTPError: HTTP Error 422: Unprocessable Entity"
+ },
+ "workday:dowjones": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:ecolab": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:fanniemae": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:freddiemac": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:gdit": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:geico": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:hpe": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:hq": {
+  "last_ok": "2026-12-18"
+ },
  "workday:jj": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:landolakes": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:leidos": {
   "last_ok": "2026-12-18"
  },
  "workday:medtronic": {
@@ -122,18 +211,61 @@
  "workday:msd": {
   "last_ok": "2026-12-18"
  },
+ "workday:ngc": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:pnc": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:polaris": {
+  "last_ok": "2026-12-18"
+ },
  "workday:pru": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:rockwellautomation": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:salesforce": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:synchronyfinancial": {
   "last_ok": "2026-12-18"
  },
  "workday:target": {
   "last_ok": "2026-12-18"
  },
- "workday:uhg": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-18",
-  "last_error": "HTTPError: HTTP Error 422: Unprocessable Entity"
+ "workday:td": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:thomsonreuters": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:thrivent": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:tmobile": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:travelers": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:troweprice": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:ttc": {
+  "last_ok": "2026-12-18"
  },
  "workday:usbank": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:vanguard": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:verizon": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:xcelenergy": {
   "last_ok": "2026-12-18"
  }
 }
