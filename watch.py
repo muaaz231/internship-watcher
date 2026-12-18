@@ -361,6 +361,19 @@ def main():
             records += recs
             log(f"{name}: {len(recs)}" + (f"  ERROR {err}" if err else ""))
 
+    # TEST_ALERT=1: send one sample alert built from a real current match, then stop without saving anything
+    if os.environ.get("TEST_ALERT") == "1":
+        cands = [(r, d) for r in records for d in [decide(r)] if d]
+        cands.sort(key=lambda x: (not x[1]["area"], -(x[0]["posted"] or 0)))
+        if cands:
+            r, d = cands[0]
+            title, msg = fmt(r, d)
+            push("TEST: " + title, msg, r["url"], "Open posting", 0)
+            log(f"TEST alert sent for {r['company']}: {r['title']}")
+        else:
+            push("TEST: internship watcher", "No posting matches your filters right now, but alerts are working.")
+        return
+
     # new = never seen by id AND never seen by company|title (the same job often shows up in several lists)
     new, matched = [], []
     for r in records:
