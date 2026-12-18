@@ -19,7 +19,7 @@ Env
   PUSHOVER_TOKEN, PUSHOVER_USER   (GitHub Actions secrets; without them it only prints)
   DRY_RUN=1                       (print, never push, never write state)
 """
-import json, os, re, sys, time, html, hashlib, urllib.request, urllib.parse, datetime as dt
+import json, os, re, sys, time, html, hashlib, threading, urllib.request, urllib.error, urllib.parse, datetime as dt
 from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -164,12 +164,25 @@ def src_ashby(slug):
     return out
 
 
+WD_LOCK = threading.Lock()
+
+
 def src_workday(w):
     url = f"https://{w['host']}/wday/cxs/{w['tenant']}/{w['site']}/jobs"
     out = []
-    for q in ("intern", "internship"):
+    for q in ("intern",):
         body = json.dumps({"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": q}).encode()
-        d = json.loads(fetch(url, data=body, headers={"Content-Type": "application/json"}))
+        # Workday rate-limits bursts from one IP, so Workday calls go one at a time with a gap
+        with WD_LOCK:
+            for attempt in range(2):
+                try:
+                    d = json.loads(fetch(url, data=body, headers={"Content-Type": "application/json"}))
+                    break
+                except urllib.error.HTTPError as e:
+                    if e.code != 429 or attempt:
+                        raise
+                    time.sleep(8)
+            time.sleep(2)
         for j in d.get("jobPostings", []):
             path = j.get("externalPath") or ""
             posted = workday_posted(j.get("postedOn"))
