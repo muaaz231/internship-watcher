@@ -167,11 +167,6 @@
  "workday:citi": {
   "last_ok": "2026-12-18"
  },
- "workday:comcast": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-18",
-  "last_error": "HTTPError: HTTP Error 422: Unprocessable Entity"
- },
  "workday:dowjones": {
   "last_ok": "2026-12-18"
  },
