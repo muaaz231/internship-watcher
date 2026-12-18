@@ -266,12 +266,6 @@
         "site": "TRowePrice"
       },
       {
-        "name": "Comcast",
-        "host": "comcast.wd5.myworkdayjobs.com",
-        "tenant": "comcast",
-        "site": "Comcast_Careers"
-      },
-      {
         "name": "PNC",
         "host": "pnc.wd5.myworkdayjobs.com",
         "tenant": "pnc",
