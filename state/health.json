@@ -104,16 +104,36 @@
  "list:zapply": {
   "last_ok": "2026-12-18"
  },
+ "workday:3m": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:ameriprise": {
+  "last_ok": "2026-12-18"
+ },
  "workday:capitalone": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:jj": {
   "last_ok": "2026-12-18"
  },
  "workday:medtronic": {
   "last_ok": "2026-12-18"
  },
+ "workday:msd": {
+  "last_ok": "2026-12-18"
+ },
  "workday:pru": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:target": {
+  "last_ok": "2026-12-18"
+ },
+ "workday:uhg": {
   "fail_runs": 1,
   "failing_since": "2026-12-18",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "last_error": "HTTPError: HTTP Error 422: Unprocessable Entity"
+ },
+ "workday:usbank": {
   "last_ok": "2026-12-18"
  }
 }
