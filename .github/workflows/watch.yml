@@ -1,8 +1,8 @@
 name: Internship watcher
 
 on:
-  # schedule:                # turned on once the repo is public and the Pushover secrets are added
-  #   - cron: "*/10 * * * *"   # GitHub may start runs a few minutes late
+  schedule:
+    - cron: "*/10 * * * *"   # GitHub may start runs a few minutes late
   workflow_dispatch: {}
 
 permissions:
