@@ -89,12 +89,6 @@
         "site": "targetcareers"
       },
       {
-        "name": "UnitedHealth Group",
-        "host": "uhg.wd1.myworkdayjobs.com",
-        "tenant": "uhg",
-        "site": "External"
-      },
-      {
         "name": "3M",
         "host": "3m.wd1.myworkdayjobs.com",
         "tenant": "3m",
