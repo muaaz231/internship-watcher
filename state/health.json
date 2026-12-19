@@ -153,9 +153,6 @@
   "last_ok": "2026-12-19"
  },
  "workday:caci": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-19",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-19"
  },
  "workday:capitalone": {
