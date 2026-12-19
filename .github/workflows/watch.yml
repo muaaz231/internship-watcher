@@ -20,7 +20,7 @@ concurrency:
 jobs:
   watch:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
 
@@ -40,6 +40,11 @@ jobs:
             echo "nothing new"
           else
             git commit -m "watcher: update seen postings" -q
-            git pull --rebase -q || true
-            git push -q
+            # Retry the save so a GitHub network hiccup doesn't cause repeat alerts next run.
+            for i in 1 2 3 4; do
+              timeout 60 git pull --rebase -q || true
+              if timeout 60 git push -q; then exit 0; fi
+              echo "push failed (try $i), retrying"; sleep 15
+            done
+            exit 1
           fi
