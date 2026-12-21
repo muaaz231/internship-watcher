@@ -234,7 +234,7 @@ def is_us(locs):
 
 def tech_intern(r, need_intern_word):
     t = r["title"]
-    if need_intern_word and not re.search(r"\bintern", t, re.I):
+    if need_intern_word and not re.search(r"\bintern(ship)?s?\b", t, re.I):
         return False
     if re.search(r"\b(Fall|Winter|Spring)\b", t, re.I) and not re.search(r"summer", t, re.I):
         return False
