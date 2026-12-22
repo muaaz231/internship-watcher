@@ -132,6 +132,9 @@
   "last_ok": "2026-12-22"
  },
  "workday:3m": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-22",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-22"
  },
  "workday:abbott": {
@@ -141,48 +144,78 @@
   "last_ok": "2026-12-22"
  },
  "workday:bah": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-22",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-22"
  },
  "workday:bloomberg": {
   "last_ok": "2026-12-22"
  },
  "workday:boeing": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-22",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-22"
  },
  "workday:bristolmyerssquibb": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-22",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-22"
  },
  "workday:caci": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-22",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-22"
  },
  "workday:capitalone": {
   "last_ok": "2026-12-22"
  },
  "workday:chrobinson": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-22",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-22"
  },
  "workday:cigna": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-22",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-22"
  },
  "workday:citi": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-22",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-22"
  },
  "workday:dowjones": {
   "last_ok": "2026-12-22"
  },
  "workday:ecolab": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-22",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-22"
  },
  "workday:fanniemae": {
   "last_ok": "2026-12-22"
  },
  "workday:freddiemac": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-22",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-22"
  },
  "workday:gdit": {
   "last_ok": "2026-12-22"
  },
  "workday:geico": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-22",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-22"
  },
  "workday:hpe": {
@@ -192,6 +225,9 @@
   "last_ok": "2026-12-22"
  },
  "workday:jj": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-22",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-22"
  },
  "workday:landolakes": {
@@ -201,9 +237,15 @@
   "last_ok": "2026-12-22"
  },
  "workday:medtronic": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-22",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-22"
  },
  "workday:msd": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-22",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-22"
  },
  "workday:ngc": {
@@ -219,12 +261,18 @@
   "last_ok": "2026-12-22"
  },
  "workday:rockwellautomation": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-22",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-22"
  },
  "workday:salesforce": {
   "last_ok": "2026-12-22"
  },
  "workday:synchronyfinancial": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-22",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-22"
  },
  "workday:target": {
@@ -237,9 +285,15 @@
   "last_ok": "2026-12-22"
  },
  "workday:thrivent": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-22",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-22"
  },
  "workday:tmobile": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-22",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-22"
  },
  "workday:travelers": {
@@ -249,6 +303,9 @@
   "last_ok": "2026-12-22"
  },
  "workday:ttc": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-22",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-22"
  },
  "workday:usbank": {
