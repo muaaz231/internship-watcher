@@ -1,323 +1,266 @@
 {
  "ashby:aurora-operations-inc": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "ashby:cohere": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "ashby:notion": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "ashby:openai": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "ashby:ramp": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:affirm": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:airbnb": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:anthropic": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:asana": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:brex": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:cloudflare": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:coinbase": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:compeerfinancial": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:databricks": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:datadog": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:doordashusa": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:duolingo": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:figma": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:fiveringsllc": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:gitlab": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:icapitalnetwork": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:janestreet": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:lyft": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:mongodb": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:pinterest": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:point72": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:robinhood": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:roblox": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:samsara": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:scaleai": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:schonfeld": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:squarespace": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:stripe": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:tactilemedical": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:thenewyorktimes": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:twilio": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "greenhouse:virtu": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "lever:palantir": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "lever:spotify": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "list:Simplify": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "list:sndsh404": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "list:speedyapply": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "list:vanshb03": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "list:zapply": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:3m": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-22",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:abbott": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:ameriprise": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:bah": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-22",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:bloomberg": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:boeing": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-22",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:bristolmyerssquibb": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-22",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:caci": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-22",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:capitalone": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:chrobinson": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-22",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:cigna": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-22",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:citi": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-22",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:dowjones": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:ecolab": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-22",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:fanniemae": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:freddiemac": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-22",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:gdit": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:geico": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-22",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:hpe": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:hq": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:jj": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-22",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:landolakes": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:leidos": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:medtronic": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-22",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:msd": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-22",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:ngc": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:pnc": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:polaris": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:pru": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:rockwellautomation": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-22",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:salesforce": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:synchronyfinancial": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-22",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:target": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:td": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:thomsonreuters": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:thrivent": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-22",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:tmobile": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-22",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:travelers": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:troweprice": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:ttc": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-22",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:usbank": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:vanguard": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:verizon": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  },
  "workday:xcelenergy": {
-  "last_ok": "2026-12-22"
+  "last_ok": "2026-12-23"
  }
 }
