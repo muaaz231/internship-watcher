@@ -23,6 +23,8 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # latest saved state, not the copy from when the run was requested
 
       - name: Check for new postings
         env:
