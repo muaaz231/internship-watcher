@@ -234,6 +234,9 @@
   "last_ok": "2026-12-24"
  },
  "workday:thomsonreuters": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-24",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-24"
  },
  "workday:thrivent": {
