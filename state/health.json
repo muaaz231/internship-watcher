@@ -21,6 +21,9 @@
   "last_ok": "2026-12-24"
  },
  "greenhouse:anthropic": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-24",
+  "last_error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>",
   "last_ok": "2026-12-24"
  },
  "greenhouse:asana": {
@@ -132,6 +135,9 @@
   "last_ok": "2026-12-24"
  },
  "workday:3m": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-24",
+  "last_error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>",
   "last_ok": "2026-12-24"
  },
  "workday:abbott": {
@@ -219,6 +225,9 @@
   "last_ok": "2026-12-24"
  },
  "workday:rockwellautomation": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-24",
+  "last_error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>",
   "last_ok": "2026-12-24"
  },
  "workday:salesforce": {
