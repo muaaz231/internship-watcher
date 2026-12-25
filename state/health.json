@@ -177,15 +177,9 @@
   "last_ok": "2026-12-25"
  },
  "workday:freddiemac": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-25",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-25"
  },
  "workday:gdit": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-25",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-25"
  },
  "workday:geico": {
@@ -204,9 +198,6 @@
   "last_ok": "2026-12-25"
  },
  "workday:leidos": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-25",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-25"
  },
  "workday:medtronic": {
@@ -219,9 +210,6 @@
   "last_ok": "2026-12-25"
  },
  "workday:pnc": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-25",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-25"
  },
  "workday:polaris": {
@@ -243,9 +231,6 @@
   "last_ok": "2026-12-25"
  },
  "workday:td": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-25",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-25"
  },
  "workday:thomsonreuters": {
@@ -261,9 +246,6 @@
   "last_ok": "2026-12-25"
  },
  "workday:troweprice": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-25",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-25"
  },
  "workday:ttc": {
