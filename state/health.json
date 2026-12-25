@@ -120,6 +120,9 @@
   "last_ok": "2026-12-25"
  },
  "list:sndsh404": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-25",
+  "last_error": "HTTPError: HTTP Error 503: Backend.max_conn reached",
   "last_ok": "2026-12-25"
  },
  "list:speedyapply": {
@@ -129,12 +132,12 @@
   "last_ok": "2026-12-25"
  },
  "list:zapply": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-25",
+  "last_error": "HTTPError: HTTP Error 503: Backend.max_conn reached",
   "last_ok": "2026-12-25"
  },
  "workday:3m": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-25",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-25"
  },
  "workday:abbott": {
@@ -171,18 +174,12 @@
   "last_ok": "2026-12-25"
  },
  "workday:dowjones": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-25",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-25"
  },
  "workday:ecolab": {
   "last_ok": "2026-12-25"
  },
  "workday:fanniemae": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-25",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-25"
  },
  "workday:freddiemac": {
@@ -204,9 +201,6 @@
   "last_ok": "2026-12-25"
  },
  "workday:landolakes": {
-  "fail_runs": 2,
-  "failing_since": "2026-12-25",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-25"
  },
  "workday:leidos": {
@@ -243,9 +237,6 @@
   "last_ok": "2026-12-25"
  },
  "workday:td": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-25",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-25"
  },
  "workday:thomsonreuters": {
