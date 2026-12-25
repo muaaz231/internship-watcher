@@ -135,9 +135,6 @@
   "last_ok": "2026-12-25"
  },
  "workday:abbott": {
-  "fail_runs": 2,
-  "failing_since": "2026-12-25",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-25"
  },
  "workday:ameriprise": {
@@ -150,9 +147,6 @@
   "last_ok": "2026-12-25"
  },
  "workday:boeing": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-25",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-25"
  },
  "workday:bristolmyerssquibb": {
