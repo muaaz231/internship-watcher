@@ -201,9 +201,6 @@
   "last_ok": "2026-12-25"
  },
  "workday:medtronic": {
-  "fail_runs": 5,
-  "failing_since": "2026-12-25",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-25"
  },
  "workday:msd": {
@@ -219,9 +216,6 @@
   "last_ok": "2026-12-25"
  },
  "workday:pru": {
-  "fail_runs": 5,
-  "failing_since": "2026-12-25",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-25"
  },
  "workday:rockwellautomation": {
@@ -234,9 +228,6 @@
   "last_ok": "2026-12-25"
  },
  "workday:target": {
-  "fail_runs": 10,
-  "failing_since": "2026-12-25",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-25"
  },
  "workday:td": {
