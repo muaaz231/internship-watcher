@@ -132,6 +132,9 @@
   "last_ok": "2026-12-25"
  },
  "workday:3m": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-25",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-25"
  },
  "workday:abbott": {
@@ -219,6 +222,9 @@
   "last_ok": "2026-12-25"
  },
  "workday:rockwellautomation": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-25",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-25"
  },
  "workday:salesforce": {
