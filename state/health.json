@@ -120,9 +120,6 @@
   "last_ok": "2026-12-25"
  },
  "list:sndsh404": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-25",
-  "last_error": "HTTPError: HTTP Error 503: Backend.max_conn reached",
   "last_ok": "2026-12-25"
  },
  "list:speedyapply": {
@@ -132,9 +129,6 @@
   "last_ok": "2026-12-25"
  },
  "list:zapply": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-25",
-  "last_error": "HTTPError: HTTP Error 503: Backend.max_conn reached",
   "last_ok": "2026-12-25"
  },
  "workday:3m": {
