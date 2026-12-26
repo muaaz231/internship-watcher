@@ -135,9 +135,6 @@
   "last_ok": "2026-12-26"
  },
  "workday:abbott": {
-  "fail_runs": 3,
-  "failing_since": "2026-12-26",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-26"
  },
  "workday:ameriprise": {
@@ -189,9 +186,6 @@
   "last_ok": "2026-12-26"
  },
  "workday:hpe": {
-  "fail_runs": 2,
-  "failing_since": "2026-12-26",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-26"
  },
  "workday:hq": {
@@ -240,24 +234,15 @@
   "last_ok": "2026-12-26"
  },
  "workday:thomsonreuters": {
-  "fail_runs": 2,
-  "failing_since": "2026-12-26",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-26"
  },
  "workday:thrivent": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-26",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-26"
  },
  "workday:tmobile": {
   "last_ok": "2026-12-26"
  },
  "workday:travelers": {
-  "fail_runs": 2,
-  "failing_since": "2026-12-26",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-26"
  },
  "workday:troweprice": {
