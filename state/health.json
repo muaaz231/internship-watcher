@@ -123,9 +123,15 @@
   "last_ok": "2026-12-26"
  },
  "list:speedyapply": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-26",
+  "last_error": "HTTPError: HTTP Error 503: Backend.max_conn reached",
   "last_ok": "2026-12-26"
  },
  "list:vanshb03": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-26",
+  "last_error": "HTTPError: HTTP Error 503: Backend.max_conn reached",
   "last_ok": "2026-12-26"
  },
  "list:zapply": {
@@ -252,10 +258,7 @@
   "last_ok": "2026-12-26"
  },
  "workday:usbank": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-26",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-25"
+  "last_ok": "2026-12-26"
  },
  "workday:vanguard": {
   "last_ok": "2026-12-26"
