@@ -201,9 +201,6 @@
   "last_ok": "2026-12-27"
  },
  "workday:medtronic": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-27",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-27"
  },
  "workday:msd": {
@@ -228,9 +225,6 @@
   "last_ok": "2026-12-27"
  },
  "workday:synchronyfinancial": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-27",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-27"
  },
  "workday:target": {
@@ -240,9 +234,6 @@
   "last_ok": "2026-12-27"
  },
  "workday:thomsonreuters": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-27",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-27"
  },
  "workday:thrivent": {
