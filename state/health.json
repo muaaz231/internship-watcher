@@ -183,6 +183,9 @@
   "last_ok": "2026-12-27"
  },
  "workday:geico": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-27",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-27"
  },
  "workday:hpe": {
@@ -219,6 +222,9 @@
   "last_ok": "2026-12-27"
  },
  "workday:rockwellautomation": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-27",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-27"
  },
  "workday:salesforce": {
@@ -228,6 +234,9 @@
   "last_ok": "2026-12-27"
  },
  "workday:target": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-27",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-27"
  },
  "workday:td": {
