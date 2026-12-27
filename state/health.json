@@ -132,9 +132,6 @@
   "last_ok": "2026-12-27"
  },
  "workday:3m": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-27",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-27"
  },
  "workday:abbott": {
@@ -171,9 +168,6 @@
   "last_ok": "2026-12-27"
  },
  "workday:dowjones": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-27",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-27"
  },
  "workday:ecolab": {
@@ -198,9 +192,6 @@
   "last_ok": "2026-12-27"
  },
  "workday:jj": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-27",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-27"
  },
  "workday:landolakes": {
