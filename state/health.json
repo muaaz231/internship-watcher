@@ -132,9 +132,6 @@
   "last_ok": "2026-12-27"
  },
  "workday:3m": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-27",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-27"
  },
  "workday:abbott": {
@@ -180,6 +177,9 @@
   "last_ok": "2026-12-27"
  },
  "workday:freddiemac": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-27",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-27"
  },
  "workday:gdit": {
@@ -219,9 +219,6 @@
   "last_ok": "2026-12-27"
  },
  "workday:pru": {
-  "fail_runs": 4,
-  "failing_since": "2026-12-27",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-27"
  },
  "workday:rockwellautomation": {
@@ -234,9 +231,6 @@
   "last_ok": "2026-12-27"
  },
  "workday:target": {
-  "fail_runs": 6,
-  "failing_since": "2026-12-27",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-27"
  },
  "workday:td": {
