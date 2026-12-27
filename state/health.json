@@ -198,9 +198,6 @@
   "last_ok": "2026-12-27"
  },
  "workday:leidos": {
-  "fail_runs": 5,
-  "failing_since": "2026-12-27",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-27"
  },
  "workday:medtronic": {
@@ -246,9 +243,6 @@
   "last_ok": "2026-12-27"
  },
  "workday:travelers": {
-  "fail_runs": 7,
-  "failing_since": "2026-12-27",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-27"
  },
  "workday:troweprice": {
