@@ -138,60 +138,33 @@
   "last_ok": "2026-12-28"
  },
  "workday:ameriprise": {
-  "fail_runs": 2,
-  "failing_since": "2026-12-28",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:bah": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-28",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:bloomberg": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-28",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:boeing": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-28",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:bristolmyerssquibb": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-28",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:caci": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-28",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:capitalone": {
   "last_ok": "2026-12-28"
  },
  "workday:chrobinson": {
-  "fail_runs": 2,
-  "failing_since": "2026-12-28",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:cigna": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-28",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:citi": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-28",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:dowjones": {
@@ -204,9 +177,6 @@
   "last_ok": "2026-12-28"
  },
  "workday:freddiemac": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-28",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:gdit": {
@@ -216,9 +186,6 @@
   "last_ok": "2026-12-28"
  },
  "workday:hpe": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-28",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:hq": {
@@ -228,24 +195,15 @@
   "last_ok": "2026-12-28"
  },
  "workday:landolakes": {
-  "fail_runs": 3,
-  "failing_since": "2026-12-28",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:leidos": {
   "last_ok": "2026-12-28"
  },
  "workday:medtronic": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-28",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:msd": {
-  "fail_runs": 2,
-  "failing_since": "2026-12-28",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:ngc": {
@@ -255,15 +213,9 @@
   "last_ok": "2026-12-28"
  },
  "workday:polaris": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-28",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:pru": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-28",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:rockwellautomation": {
@@ -273,45 +225,27 @@
   "last_ok": "2026-12-28"
  },
  "workday:synchronyfinancial": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-28",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:target": {
   "last_ok": "2026-12-28"
  },
  "workday:td": {
-  "fail_runs": 2,
-  "failing_since": "2026-12-28",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:thomsonreuters": {
   "last_ok": "2026-12-28"
  },
  "workday:thrivent": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-28",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:tmobile": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-28",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:travelers": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-28",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:troweprice": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-28",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:ttc": {
@@ -327,9 +261,6 @@
   "last_ok": "2026-12-28"
  },
  "workday:xcelenergy": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-28",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  }
 }
