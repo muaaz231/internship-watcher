@@ -132,6 +132,9 @@
   "last_ok": "2026-12-28"
  },
  "workday:3m": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-28",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:abbott": {
@@ -141,6 +144,9 @@
   "last_ok": "2026-12-28"
  },
  "workday:bah": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-28",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:bloomberg": {
@@ -159,6 +165,9 @@
   "last_ok": "2026-12-28"
  },
  "workday:chrobinson": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-28",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:cigna": {
@@ -168,6 +177,9 @@
   "last_ok": "2026-12-28"
  },
  "workday:dowjones": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-28",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:ecolab": {
@@ -192,15 +204,24 @@
   "last_ok": "2026-12-28"
  },
  "workday:jj": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-28",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:landolakes": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-28",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:leidos": {
   "last_ok": "2026-12-28"
  },
  "workday:medtronic": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-28",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:msd": {
@@ -213,6 +234,9 @@
   "last_ok": "2026-12-28"
  },
  "workday:polaris": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-28",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:pru": {
@@ -234,6 +258,9 @@
   "last_ok": "2026-12-28"
  },
  "workday:thomsonreuters": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-28",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-28"
  },
  "workday:thrivent": {
