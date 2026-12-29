@@ -186,9 +186,6 @@
   "last_ok": "2026-12-29"
  },
  "workday:hpe": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-29",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-29"
  },
  "workday:hq": {
@@ -219,9 +216,6 @@
   "last_ok": "2026-12-29"
  },
  "workday:pru": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-29",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-29"
  },
  "workday:rockwellautomation": {
