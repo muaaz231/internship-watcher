@@ -159,6 +159,9 @@
   "last_ok": "2026-12-29"
  },
  "workday:chrobinson": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-29",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-29"
  },
  "workday:cigna": {
@@ -192,6 +195,9 @@
   "last_ok": "2026-12-29"
  },
  "workday:jj": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-29",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-29"
  },
  "workday:landolakes": {
@@ -201,9 +207,15 @@
   "last_ok": "2026-12-29"
  },
  "workday:medtronic": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-29",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-29"
  },
  "workday:msd": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-29",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-29"
  },
  "workday:ngc": {
@@ -252,6 +264,9 @@
   "last_ok": "2026-12-29"
  },
  "workday:usbank": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-29",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-29"
  },
  "workday:vanguard": {
