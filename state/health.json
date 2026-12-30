@@ -138,9 +138,6 @@
   "last_ok": "2026-12-30"
  },
  "workday:ameriprise": {
-  "fail_runs": 2,
-  "failing_since": "2026-12-30",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "workday:bah": {
@@ -162,18 +159,12 @@
   "last_ok": "2026-12-30"
  },
  "workday:chrobinson": {
-  "fail_runs": 2,
-  "failing_since": "2026-12-30",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "workday:cigna": {
   "last_ok": "2026-12-30"
  },
  "workday:citi": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-30",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "workday:dowjones": {
@@ -201,9 +192,6 @@
   "last_ok": "2026-12-30"
  },
  "workday:jj": {
-  "fail_runs": 2,
-  "failing_since": "2026-12-30",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "workday:landolakes": {
@@ -216,9 +204,6 @@
   "last_ok": "2026-12-30"
  },
  "workday:msd": {
-  "fail_runs": 2,
-  "failing_since": "2026-12-30",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "workday:ngc": {
@@ -228,9 +213,6 @@
   "last_ok": "2026-12-30"
  },
  "workday:polaris": {
-  "fail_runs": 2,
-  "failing_since": "2026-12-30",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "workday:pru": {
@@ -243,21 +225,18 @@
   "last_ok": "2026-12-30"
  },
  "workday:synchronyfinancial": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-30",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "workday:target": {
   "last_ok": "2026-12-30"
  },
  "workday:td": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "workday:thomsonreuters": {
-  "fail_runs": 2,
-  "failing_since": "2026-12-30",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "workday:thrivent": {
