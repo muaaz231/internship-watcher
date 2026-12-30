@@ -15,27 +15,45 @@
   "last_ok": "2026-12-30"
  },
  "greenhouse:affirm": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "greenhouse:airbnb": {
   "last_ok": "2026-12-30"
  },
  "greenhouse:anthropic": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "greenhouse:asana": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "greenhouse:brex": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "greenhouse:cloudflare": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "greenhouse:coinbase": {
   "last_ok": "2026-12-30"
  },
  "greenhouse:compeerfinancial": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "greenhouse:databricks": {
@@ -45,69 +63,123 @@
   "last_ok": "2026-12-30"
  },
  "greenhouse:doordashusa": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "greenhouse:duolingo": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "greenhouse:figma": {
   "last_ok": "2026-12-30"
  },
  "greenhouse:fiveringsllc": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "greenhouse:gitlab": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "greenhouse:icapitalnetwork": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "greenhouse:janestreet": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "greenhouse:lyft": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "greenhouse:mongodb": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "greenhouse:pinterest": {
   "last_ok": "2026-12-30"
  },
  "greenhouse:point72": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "greenhouse:robinhood": {
   "last_ok": "2026-12-30"
  },
  "greenhouse:roblox": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "greenhouse:samsara": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "greenhouse:scaleai": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "greenhouse:schonfeld": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "greenhouse:squarespace": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "greenhouse:stripe": {
   "last_ok": "2026-12-30"
  },
  "greenhouse:tactilemedical": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "greenhouse:thenewyorktimes": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "greenhouse:twilio": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "greenhouse:virtu": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "lever:palantir": {
