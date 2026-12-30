@@ -138,6 +138,9 @@
   "last_ok": "2026-12-30"
  },
  "workday:ameriprise": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "workday:bah": {
@@ -165,6 +168,9 @@
   "last_ok": "2026-12-30"
  },
  "workday:citi": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "workday:dowjones": {
@@ -207,6 +213,9 @@
   "last_ok": "2026-12-30"
  },
  "workday:ngc": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "workday:pnc": {
