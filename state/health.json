@@ -171,9 +171,6 @@
   "last_ok": "2026-12-30"
  },
  "workday:ecolab": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-30",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "workday:fanniemae": {
@@ -204,9 +201,6 @@
   "last_ok": "2026-12-30"
  },
  "workday:medtronic": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-30",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "workday:msd": {
@@ -231,6 +225,9 @@
   "last_ok": "2026-12-30"
  },
  "workday:synchronyfinancial": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "workday:target": {
