@@ -228,6 +228,9 @@
   "last_ok": "2026-12-30"
  },
  "workday:target": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-30",
+  "last_error": "HTTPError: HTTP Error 500: Internal Server Error",
   "last_ok": "2026-12-30"
  },
  "workday:td": {
