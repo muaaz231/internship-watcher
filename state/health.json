@@ -138,9 +138,6 @@
   "last_ok": "2026-12-30"
  },
  "workday:ameriprise": {
-  "fail_runs": 2,
-  "failing_since": "2026-12-30",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "workday:bah": {
@@ -183,9 +180,6 @@
   "last_ok": "2026-12-30"
  },
  "workday:gdit": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-30",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "workday:geico": {
@@ -219,15 +213,9 @@
   "last_ok": "2026-12-30"
  },
  "workday:polaris": {
-  "fail_runs": 6,
-  "failing_since": "2026-12-30",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "workday:pru": {
-  "fail_runs": 2,
-  "failing_since": "2026-12-30",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "workday:rockwellautomation": {
@@ -240,33 +228,21 @@
   "last_ok": "2026-12-30"
  },
  "workday:target": {
-  "fail_runs": 2,
-  "failing_since": "2026-12-30",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "workday:td": {
   "last_ok": "2026-12-30"
  },
  "workday:thomsonreuters": {
-  "fail_runs": 6,
-  "failing_since": "2026-12-30",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "workday:thrivent": {
-  "fail_runs": 2,
-  "failing_since": "2026-12-30",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "workday:tmobile": {
   "last_ok": "2026-12-30"
  },
  "workday:travelers": {
-  "fail_runs": 2,
-  "failing_since": "2026-12-30",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "workday:troweprice": {
@@ -276,9 +252,6 @@
   "last_ok": "2026-12-30"
  },
  "workday:usbank": {
-  "fail_runs": 2,
-  "failing_since": "2026-12-30",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-30"
  },
  "workday:vanguard": {
