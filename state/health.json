@@ -111,6 +111,9 @@
   "last_ok": "2026-12-31"
  },
  "lever:palantir": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-31",
+  "last_error": "TimeoutError: The read operation timed out",
   "last_ok": "2026-12-31"
  },
  "lever:spotify": {
@@ -171,6 +174,9 @@
   "last_ok": "2026-12-31"
  },
  "workday:ecolab": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-31",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-31"
  },
  "workday:fanniemae": {
@@ -183,6 +189,9 @@
   "last_ok": "2026-12-31"
  },
  "workday:geico": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-31",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-31"
  },
  "workday:hpe": {
@@ -213,6 +222,9 @@
   "last_ok": "2026-12-31"
  },
  "workday:polaris": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-31",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-31"
  },
  "workday:pru": {
