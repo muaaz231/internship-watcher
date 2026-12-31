@@ -147,6 +147,9 @@
   "last_ok": "2026-12-31"
  },
  "workday:boeing": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-31",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-31"
  },
  "workday:bristolmyerssquibb": {
@@ -183,6 +186,9 @@
   "last_ok": "2026-12-31"
  },
  "workday:geico": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-31",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-31"
  },
  "workday:hpe": {
@@ -252,6 +258,9 @@
   "last_ok": "2026-12-31"
  },
  "workday:usbank": {
+  "fail_runs": 1,
+  "failing_since": "2026-12-31",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-31"
  },
  "workday:vanguard": {
