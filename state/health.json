@@ -201,9 +201,6 @@
   "last_ok": "2026-12-31"
  },
  "workday:medtronic": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-31",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-31"
  },
  "workday:msd": {
@@ -243,9 +240,6 @@
   "last_ok": "2026-12-31"
  },
  "workday:tmobile": {
-  "fail_runs": 1,
-  "failing_since": "2026-12-31",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-31"
  },
  "workday:travelers": {
