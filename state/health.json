@@ -111,9 +111,6 @@
   "last_ok": "2027-01-01"
  },
  "lever:palantir": {
-  "fail_runs": 1,
-  "failing_since": "2027-01-01",
-  "last_error": "TimeoutError: The read operation timed out",
   "last_ok": "2027-01-01"
  },
  "lever:spotify": {
@@ -141,9 +138,6 @@
   "last_ok": "2027-01-01"
  },
  "workday:ameriprise": {
-  "fail_runs": 1,
-  "failing_since": "2027-01-01",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
  },
  "workday:bah": {
@@ -192,18 +186,12 @@
   "last_ok": "2027-01-01"
  },
  "workday:hpe": {
-  "fail_runs": 1,
-  "failing_since": "2027-01-01",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
  },
  "workday:hq": {
   "last_ok": "2027-01-01"
  },
  "workday:jj": {
-  "fail_runs": 1,
-  "failing_since": "2027-01-01",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
  },
  "workday:landolakes": {
@@ -237,18 +225,12 @@
   "last_ok": "2027-01-01"
  },
  "workday:synchronyfinancial": {
-  "fail_runs": 1,
-  "failing_since": "2027-01-01",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
  },
  "workday:target": {
   "last_ok": "2027-01-01"
  },
  "workday:td": {
-  "fail_runs": 1,
-  "failing_since": "2027-01-01",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
  },
  "workday:thomsonreuters": {
