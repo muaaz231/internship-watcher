@@ -153,6 +153,9 @@
   "last_ok": "2027-01-01"
  },
  "workday:caci": {
+  "fail_runs": 1,
+  "failing_since": "2027-01-01",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
  },
  "workday:capitalone": {
@@ -195,6 +198,9 @@
   "last_ok": "2027-01-01"
  },
  "workday:landolakes": {
+  "fail_runs": 1,
+  "failing_since": "2027-01-01",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
  },
  "workday:leidos": {
@@ -210,9 +216,6 @@
   "last_ok": "2027-01-01"
  },
  "workday:pnc": {
-  "fail_runs": 1,
-  "failing_since": "2027-01-01",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
  },
  "workday:polaris": {
@@ -240,12 +243,18 @@
   "last_ok": "2027-01-01"
  },
  "workday:thrivent": {
+  "fail_runs": 1,
+  "failing_since": "2027-01-01",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
  },
  "workday:tmobile": {
   "last_ok": "2027-01-01"
  },
  "workday:travelers": {
+  "fail_runs": 1,
+  "failing_since": "2027-01-01",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
  },
  "workday:troweprice": {
@@ -255,6 +264,9 @@
   "last_ok": "2027-01-01"
  },
  "workday:usbank": {
+  "fail_runs": 1,
+  "failing_since": "2027-01-01",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
  },
  "workday:vanguard": {
