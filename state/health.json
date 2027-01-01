@@ -132,16 +132,13 @@
   "last_ok": "2027-01-01"
  },
  "workday:3m": {
-  "fail_runs": 1,
-  "failing_since": "2027-01-01",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
  },
  "workday:abbott": {
   "last_ok": "2027-01-01"
  },
  "workday:ameriprise": {
-  "fail_runs": 1,
+  "fail_runs": 2,
   "failing_since": "2027-01-01",
   "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
@@ -165,9 +162,6 @@
   "last_ok": "2027-01-01"
  },
  "workday:chrobinson": {
-  "fail_runs": 1,
-  "failing_since": "2027-01-01",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
  },
  "workday:cigna": {
@@ -201,7 +195,7 @@
   "last_ok": "2027-01-01"
  },
  "workday:jj": {
-  "fail_runs": 1,
+  "fail_runs": 2,
   "failing_since": "2027-01-01",
   "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
@@ -216,9 +210,6 @@
   "last_ok": "2027-01-01"
  },
  "workday:msd": {
-  "fail_runs": 1,
-  "failing_since": "2027-01-01",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
  },
  "workday:ngc": {
@@ -228,9 +219,6 @@
   "last_ok": "2027-01-01"
  },
  "workday:polaris": {
-  "fail_runs": 3,
-  "failing_since": "2027-01-01",
-  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
  },
  "workday:pru": {
@@ -246,7 +234,7 @@
   "last_ok": "2027-01-01"
  },
  "workday:target": {
-  "fail_runs": 1,
+  "fail_runs": 2,
   "failing_since": "2027-01-01",
   "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
@@ -264,6 +252,9 @@
   "last_ok": "2027-01-01"
  },
  "workday:travelers": {
+  "fail_runs": 1,
+  "failing_since": "2027-01-01",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
  },
  "workday:troweprice": {
@@ -273,6 +264,9 @@
   "last_ok": "2027-01-01"
  },
  "workday:usbank": {
+  "fail_runs": 1,
+  "failing_since": "2027-01-01",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
  },
  "workday:vanguard": {
