@@ -180,6 +180,9 @@
   "last_ok": "2027-01-01"
  },
  "workday:gdit": {
+  "fail_runs": 1,
+  "failing_since": "2027-01-01",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
  },
  "workday:geico": {
@@ -210,9 +213,15 @@
   "last_ok": "2027-01-01"
  },
  "workday:pnc": {
+  "fail_runs": 1,
+  "failing_since": "2027-01-01",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
  },
  "workday:polaris": {
+  "fail_runs": 1,
+  "failing_since": "2027-01-01",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
  },
  "workday:pru": {
@@ -225,6 +234,9 @@
   "last_ok": "2027-01-01"
  },
  "workday:synchronyfinancial": {
+  "fail_runs": 1,
+  "failing_since": "2027-01-01",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
  },
  "workday:target": {
@@ -243,6 +255,9 @@
   "last_ok": "2027-01-01"
  },
  "workday:travelers": {
+  "fail_runs": 1,
+  "failing_since": "2027-01-01",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-01"
  },
  "workday:troweprice": {
