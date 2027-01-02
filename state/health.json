@@ -111,6 +111,9 @@
   "last_ok": "2027-01-02"
  },
  "lever:palantir": {
+  "fail_runs": 1,
+  "failing_since": "2027-01-02",
+  "last_error": "TimeoutError: The read operation timed out",
   "last_ok": "2027-01-02"
  },
  "lever:spotify": {
