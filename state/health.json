@@ -195,6 +195,9 @@
   "last_ok": "2027-01-02"
  },
  "workday:landolakes": {
+  "fail_runs": 1,
+  "failing_since": "2027-01-02",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-02"
  },
  "workday:leidos": {
@@ -204,6 +207,9 @@
   "last_ok": "2027-01-02"
  },
  "workday:msd": {
+  "fail_runs": 1,
+  "failing_since": "2027-01-02",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-02"
  },
  "workday:ngc": {
@@ -213,6 +219,9 @@
   "last_ok": "2027-01-02"
  },
  "workday:polaris": {
+  "fail_runs": 1,
+  "failing_since": "2027-01-02",
+  "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_ok": "2027-01-02"
  },
  "workday:pru": {
