@@ -1,266 +1,266 @@
 {
  "ashby:aurora-operations-inc": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "ashby:cohere": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "ashby:notion": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "ashby:openai": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "ashby:ramp": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:affirm": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:airbnb": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:anthropic": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:asana": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:brex": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:cloudflare": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:coinbase": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:compeerfinancial": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:databricks": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:datadog": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:doordashusa": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:duolingo": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:figma": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:fiveringsllc": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:gitlab": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:icapitalnetwork": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:janestreet": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:lyft": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:mongodb": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:pinterest": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:point72": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:robinhood": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:roblox": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:samsara": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:scaleai": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:schonfeld": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:squarespace": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:stripe": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:tactilemedical": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:thenewyorktimes": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:twilio": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "greenhouse:virtu": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "lever:palantir": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "lever:spotify": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "list:Simplify": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "list:sndsh404": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "list:speedyapply": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "list:vanshb03": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "list:zapply": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:3m": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:abbott": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:ameriprise": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:bah": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:bloomberg": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:boeing": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:bristolmyerssquibb": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:caci": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:capitalone": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:chrobinson": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:cigna": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:citi": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:dowjones": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:ecolab": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:fanniemae": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:freddiemac": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:gdit": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:geico": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:hpe": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:hq": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:jj": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:landolakes": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:leidos": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:medtronic": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:msd": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:ngc": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:pnc": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:polaris": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:pru": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:rockwellautomation": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:salesforce": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:synchronyfinancial": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:target": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:td": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:thomsonreuters": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:thrivent": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:tmobile": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:travelers": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:troweprice": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:ttc": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:usbank": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:vanguard": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:verizon": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "workday:xcelenergy": {
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  }
 }
